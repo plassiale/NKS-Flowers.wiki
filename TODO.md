@@ -9,6 +9,7 @@ TODO :
  - ajouter structure commune pour les fenetres modales (eviter loading ajax pour indexation)
  - ajouter google analytics
  - renseigner balises meta pour SEO
+ - Anti spam formulaire : jQuery / PHP captcha 
 
 
  - outils mailing list + newsletter
