@@ -11,5 +11,5 @@ TODO :
  - Anti spam formulaire : jQuery / PHP captcha 
 
 
- - outils mailing list + newsletter
-
+ - outils mailing list + newsletter : http://www.cabestan.com/infographie-les-ingredients-dun-email-reussi/
+   > https://fr.sendinblue.com/ (vu avec prestashop)
