@@ -13,3 +13,7 @@ TODO :
 
  - outils mailing list + newsletter : http://www.cabestan.com/infographie-les-ingredients-dun-email-reussi/
    > https://fr.sendinblue.com/ (vu avec prestashop)
+
+
+
+- branche ie8 : affichage du site dans ie < 9 
