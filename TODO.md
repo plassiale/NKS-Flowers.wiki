@@ -16,4 +16,4 @@ TODO :
 
 
 
-- branche ie8 : affichage du site dans ie < 9 
+- branche ie8 : affichage du site dans ie <= 9 
