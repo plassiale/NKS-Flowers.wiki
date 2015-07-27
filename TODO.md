@@ -1,4 +1,5 @@
 TODO : 
+ - gestion du preload : mettre timeout et supprimer le voile (permet  d'afficher le site, même si problème js ou vieux navigateurs). Prévoir une banière d'information sur la compatibilité avec les vieux navigateurs
  - formulaire de contact : poster les données sur un serveur distant
  - background image + autres images 
  - revoir README.md
