@@ -4,7 +4,6 @@ TODO :
  - revoir README.md
  - preload utile ?
  - lazy load images : attention mettre balise <noscript> pour les robots -> http://luis-almeida.github.io/unveil/
- - fenêtres modales : charger lien externe
  - carroussel :  http://www.sitepoint.com/bootstrap-carousel-with-css3-animations/
  - ajouter google analytics + banière cookies http://www.cnil.fr/vos-obligations/sites-web-cookies-et-autres-traceurs/outils-et-codes-sources/la-mesure-daudience/
  - renseigner balises meta pour SEO
