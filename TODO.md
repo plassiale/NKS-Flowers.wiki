@@ -1,6 +1,5 @@
 TODO : 
  - lazy load images : attention mettre balise <noscript> pour les robots -> http://luis-almeida.github.io/unveil/
- - carroussel :  http://www.sitepoint.com/bootstrap-carousel-with-css3-animations/
  - renseigner balises meta pour SEO
  - Anti spam formulaire : jQuery / PHP captcha 
 
@@ -9,7 +8,7 @@ TODO :
  - outils mailing list + newsletter : http://www.cabestan.com/infographie-les-ingredients-dun-email-reussi/
    > https://fr.sendinblue.com/ (vu avec prestashop)
 
-
+- sitemap : renseigner la balise <lastmod>
 
 - branche ie8 : affichage du site dans ie <= 9 
 
